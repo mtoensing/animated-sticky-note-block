@@ -18,6 +18,6 @@
 		"wp-int": "npm install @wordpress/scripts --save-dev --save-exact @wordpress/scripts"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "31.6.0"
+		"@wordpress/scripts": "37.3.0"
 	}
 }

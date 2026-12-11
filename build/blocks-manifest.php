@@ -2,7 +2,7 @@
 // This file is generated. Do not modify it manually.
 return array(
 	'animated-sticky-note-block' => array(
-		'apiVersion' => 2,
+		'apiVersion' => 3,
 		'name' => 'create-block/animated-sticky-note-block',
 		'title' => 'Animated Sticky Note Block',
 		'category' => 'widgets',

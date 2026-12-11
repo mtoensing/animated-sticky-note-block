@@ -1,5 +1,5 @@
 {
-  "apiVersion": 2,
+  "apiVersion": 3,
   "name": "create-block/animated-sticky-note-block",
   "title": "Animated Sticky Note Block",
   "category": "widgets",
